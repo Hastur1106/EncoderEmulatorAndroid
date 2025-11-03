@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.EncoderEmulator" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:forceDarkAllowed">true</item>
+    </style>
+</resources>
